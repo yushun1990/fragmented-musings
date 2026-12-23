@@ -15,6 +15,11 @@
 - [第十一回　卖花婆婆](sanxianju/v2/11.md)
 - [第十二回　同门中人](sanxianju/v2/12.md)
 - [第十三回　半只鸭子](sanxianju/v2/13.md)
+- [第十四回　喜酒](sanxianju/v2/14.md)
+- [第十五回　第十九桌](sanxianju/v2/15.md)
+- [第十六回　南山以南](sanxianju/v2/16.md)
+- [第十七回　百年好合](sanxianju/v2/17.md)
+- [第十八回　小师弟见过大师姐](sanxianju/v2/18.md)
 - [续写记录](sanxianju/v2/continuity.md)
 
 ## 三闲居 · 第一稿（未完封存）
