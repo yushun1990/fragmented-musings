@@ -40,6 +40,9 @@
 - [第三十六回　周女侠下山](sanxianju/v2/36.md)
 - [第三十七回　环湖](sanxianju/v2/37.md)
 - [第三十八回　陈家渡的三文钱](sanxianju/v2/38.md)
+- [第三十九回　恭送三公子下山](sanxianju/v2/39.md)
+- [第四十回　两盒茶叶](sanxianju/v2/40.md)
+- [第四十一回　两枚戒指](sanxianju/v2/41.md)
 - [续写记录](sanxianju/v2/continuity.md)
 
 ## 三闲居 · 第一稿（未完封存）
