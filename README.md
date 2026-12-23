@@ -31,6 +31,12 @@
 - [第二十七回　二十块钱一个钟头](sanxianju/v2/27.md)
 - [第二十八回　不妨随他走上一程](sanxianju/v2/28.md)
 - [第二十九回　就拍了两页](sanxianju/v2/29.md)
+- [第三十回　前半截](sanxianju/v2/30.md)
+- [第三十一回　城北呢](sanxianju/v2/31.md)
+- [第三十二回　天涯才要紧](sanxianju/v2/32.md)
+- [第三十三回　第二名](sanxianju/v2/33.md)
+- [第三十四回　没问题](sanxianju/v2/34.md)
+- [第三十五回　听听你的江湖](sanxianju/v2/35.md)
 - [续写记录](sanxianju/v2/continuity.md)
 
 ## 三闲居 · 第一稿（未完封存）
