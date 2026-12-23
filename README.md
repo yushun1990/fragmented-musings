@@ -20,6 +20,7 @@
 - [第十六回　南山以南](sanxianju/v2/16.md)
 - [第十七回　百年好合](sanxianju/v2/17.md)
 - [第十八回　小师弟见过大师姐](sanxianju/v2/18.md)
+- [第十九回　两瓶酒](sanxianju/v2/19.md)
 - [续写记录](sanxianju/v2/continuity.md)
 
 ## 三闲居 · 第一稿（未完封存）
