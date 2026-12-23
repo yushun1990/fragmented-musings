@@ -37,6 +37,9 @@
 - [第三十三回　第二名](sanxianju/v2/33.md)
 - [第三十四回　两碗面](sanxianju/v2/34.md)
 - [第三十五回　听听你的江湖](sanxianju/v2/35.md)
+- [第三十六回　周女侠下山](sanxianju/v2/36.md)
+- [第三十七回　环湖](sanxianju/v2/37.md)
+- [第三十八回　陈家渡的三文钱](sanxianju/v2/38.md)
 - [续写记录](sanxianju/v2/continuity.md)
 
 ## 三闲居 · 第一稿（未完封存）
