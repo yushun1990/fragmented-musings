@@ -9,7 +9,7 @@
 - [第五回　七号场](sanxianju/v2/05.md)
 - [第六回　你晕船吗](sanxianju/v2/06.md)
 - [第七回　借道](sanxianju/v2/07.md)
-- [第八回　还差两笔](sanxianju/v2/08.md)
+- [第八回　归程](sanxianju/v2/08.md)
 - [续写记录](sanxianju/v2/continuity.md)
 
 ## 三闲居 · 第一稿（未完封存）
