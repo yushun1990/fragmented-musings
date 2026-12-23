@@ -21,6 +21,15 @@
 - [第十七回　百年好合](sanxianju/v2/17.md)
 - [第十八回　小师弟见过大师姐](sanxianju/v2/18.md)
 - [第十九回　两瓶酒](sanxianju/v2/19.md)
+- [第二十回　谁拿了这个钱](sanxianju/v2/20.md)
+- [第二十一回　流浪啊](sanxianju/v2/21.md)
+- [第二十二回　王有才](sanxianju/v2/22.md)
+- [第二十三回　第十九回收尾](sanxianju/v2/23.md)
+- [第二十四回　不怎么写](sanxianju/v2/24.md)
+- [第二十五回　违者罚款五毛](sanxianju/v2/25.md)
+- [第二十六回　陪同看房，表现尚可](sanxianju/v2/26.md)
+- [第二十七回　二十块钱一个钟头](sanxianju/v2/27.md)
+- [第二十八回　不妨随他走上一程](sanxianju/v2/28.md)
 - [续写记录](sanxianju/v2/continuity.md)
 
 ## 三闲居 · 第一稿（未完封存）
