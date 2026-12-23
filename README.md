@@ -30,6 +30,7 @@
 - [第二十六回　陪同看房，表现尚可](sanxianju/v2/26.md)
 - [第二十七回　二十块钱一个钟头](sanxianju/v2/27.md)
 - [第二十八回　不妨随他走上一程](sanxianju/v2/28.md)
+- [第二十九回　就拍了两页](sanxianju/v2/29.md)
 - [续写记录](sanxianju/v2/continuity.md)
 
 ## 三闲居 · 第一稿（未完封存）
