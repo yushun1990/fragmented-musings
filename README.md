@@ -1,6 +1,6 @@
 # Fragmented Musings
 
-## 三闲居 · 第二稿（连载中）
+## 三闲居 · 第二稿（中期修订版 · 连载中）
 
 - [第一回　十六号桌](sanxianju/v2/01.md)
 - [第二回　很满意](sanxianju/v2/02.md)
@@ -35,7 +35,7 @@
 - [第三十一回　城北呢](sanxianju/v2/31.md)
 - [第三十二回　天涯才要紧](sanxianju/v2/32.md)
 - [第三十三回　第二名](sanxianju/v2/33.md)
-- [第三十四回　没问题](sanxianju/v2/34.md)
+- [第三十四回　两碗面](sanxianju/v2/34.md)
 - [第三十五回　听听你的江湖](sanxianju/v2/35.md)
 - [续写记录](sanxianju/v2/continuity.md)
 
