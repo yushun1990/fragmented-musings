@@ -3,6 +3,13 @@
 ## 三闲居 · 第二稿（连载中）
 
 - [第一回　十六号桌](sanxianju/v2/01.md)
+- [第二回　很满意](sanxianju/v2/02.md)
+- [第三回　老方家的干菜焖肉](sanxianju/v2/03.md)
+- [第四回　一个人挺好](sanxianju/v2/04.md)
+- [第五回　七号场](sanxianju/v2/05.md)
+- [第六回　你晕船吗](sanxianju/v2/06.md)
+- [第七回　借道](sanxianju/v2/07.md)
+- [第八回　还差两笔](sanxianju/v2/08.md)
 - [续写记录](sanxianju/v2/continuity.md)
 
 ## 三闲居 · 第一稿（未完封存）
