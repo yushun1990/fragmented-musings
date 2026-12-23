@@ -11,6 +11,8 @@
 - [第七回　借道](sanxianju/v2/07.md)
 - [第八回　归程](sanxianju/v2/08.md)
 - [第九回　买卖](sanxianju/v2/09.md)
+- [第十回　二十七页红字](sanxianju/v2/10.md)
+- [第十一回　卖花婆婆](sanxianju/v2/11.md)
 - [续写记录](sanxianju/v2/continuity.md)
 
 ## 三闲居 · 第一稿（未完封存）
